@@ -1,0 +1,29 @@
+h1{
+    /* estido de construccion */
+    background-color: #f2f2f2;
+    border: 5px solid #ccc;
+    width: 50%;
+    height: 50px;
+
+    /* eStilo de alineaci[on */
+    margin : 0 auto;
+    padding: 10px;
+
+    /*EStilos de contenido */
+    color: #dcdcdc;
+    text-align: center;
+}
+
+.contend{
+    background-color: #00e9f5;
+    border: 5px solid #ccc;
+    width: 50%;
+  
+    height: auto;
+
+    margin : 0 auto;
+    padding: 10px;
+
+    color: #dcdcdc;
+    text-align: center;
+}
